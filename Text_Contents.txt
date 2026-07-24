@@ -1,0 +1,337 @@
+Absolutely! Below is content for **every image** in your bakery project. You can use these as descriptions, product details, or hover text.
+
+---
+
+# 🎂 1kg_Cakes
+
+### Classic Celebration Cake
+
+Our 1kg cakes are freshly baked with premium ingredients, making them perfect for birthdays, anniversaries, and every special occasion. Available in a variety of delicious flavors with elegant decorations.
+
+---
+
+# 🎂 2kg_Black_Forest
+
+### Black Forest Cake
+
+A rich chocolate sponge layered with fresh whipped cream and juicy cherries, finished with chocolate shavings for the perfect celebration centerpiece.
+
+---
+
+# 🏪 About_Image
+
+### About Just Her Patisserie
+
+At Just Her Patisserie, every dessert is crafted with love, passion, and the finest ingredients. Our mission is to create unforgettable moments through handcrafted cakes, pastries, and freshly baked treats.
+
+---
+
+# 🥟 Apple_Turnover
+
+### Apple Turnover
+
+Golden, flaky puff pastry filled with sweet cinnamon-spiced apples and baked until perfectly crisp.
+
+---
+
+# 👩‍🍳 Baker1
+
+### Emma Carter – Master Pastry Chef
+
+With over 12 years of baking experience, Emma specializes in elegant cakes and artisan pastries. Every dessert she creates reflects her passion for perfection.
+
+---
+
+# 👨‍🍳 Baker2
+
+### Daniel Thomas – Head Baker
+
+Daniel is passionate about fresh breads, buttery croissants, and handcrafted pastries. His dedication ensures every bake is fresh and flavorful.
+
+---
+
+# 👩‍🍳 Baker3
+
+### Sophia Wilson – Cake Artist
+
+Sophia creates stunning custom cakes and beautiful dessert decorations that make every celebration unforgettable.
+
+---
+
+# ❤️ Baking_with_care
+
+### Baked with Love
+
+Every recipe is prepared using fresh ingredients, traditional techniques, and a genuine passion for baking.
+
+---
+
+# 🥮 Baklava
+
+### Traditional Baklava
+
+Layers of crispy filo pastry filled with crunchy nuts and drizzled with sweet honey syrup.
+
+---
+
+# 🍌 Banana_Pastry_Slice
+
+### Banana Pastry Slice
+
+Light sponge cake layered with fresh banana cream and topped with silky whipped frosting.
+
+---
+
+# 🎉 Birthday_Cake1
+
+### Elegant Birthday Cake
+
+A beautifully handcrafted birthday cake designed to make every celebration memorable.
+
+---
+
+# 🎂 Birthday_Cake2
+
+### Celebration Cake
+
+Perfect for birthdays and family gatherings, decorated with premium cream and colorful toppings.
+
+---
+
+# 🍪 Biscuit_Cake2
+
+### Biscuit Cake
+
+Crunchy biscuits layered with creamy chocolate filling for a delightful dessert experience.
+
+---
+
+# 🍪 Biscuit_Cakes
+
+### Assorted Biscuit Cakes
+
+A delicious combination of crunchy biscuits and creamy layers, perfect for tea-time treats.
+
+---
+
+# 🍫 Black_Forest
+
+### Black Forest Slice
+
+Rich chocolate sponge layered with whipped cream and cherries, topped with chocolate flakes.
+
+---
+
+# 🍫 Brownie
+
+### Chocolate Brownie
+
+Dense, fudgy brownies made with premium dark chocolate for rich chocolate lovers.
+
+---
+
+# 🧀 Cheese_Danish
+
+### Cheese Danish
+
+Soft buttery pastry filled with smooth cream cheese and baked until golden brown.
+
+---
+
+# 🍫 Chocolate_Eclair
+
+### Chocolate Éclair
+
+Light choux pastry filled with vanilla cream and topped with rich chocolate glaze.
+
+---
+
+# 🎂 Chocolate_truffle
+
+### Chocolate Truffle Cake
+
+Moist chocolate sponge layered with creamy chocolate ganache for an indulgent dessert.
+
+---
+
+# 🍫 Chocolate_Truffle_Chocolate
+
+### Premium Chocolate Truffle
+
+Made with premium cocoa and silky chocolate frosting for an unforgettable chocolate experience.
+
+---
+
+# 🍮 Cream_Puff
+
+### Cream Puff
+
+Light pastry shells filled with smooth vanilla cream and dusted with powdered sugar.
+
+---
+
+# 🥐 Croissant
+
+### Butter Croissant
+
+Freshly baked buttery croissants with crispy golden layers and a soft fluffy interior.
+
+---
+
+# 🧁 Cup_Cake
+
+### Vanilla Cupcake
+
+Soft vanilla sponge topped with creamy buttercream frosting and colorful decorations.
+
+---
+
+# 🧁 Cup_Cake2
+
+### Assorted Cupcakes
+
+A delightful selection of colorful cupcakes made for every celebration.
+
+---
+
+# ⭐ Cust_Black
+
+### Sarah Johnson
+
+⭐⭐⭐⭐⭐
+
+*"The cakes were incredibly fresh and beautifully decorated. Every bite was delicious. Highly recommend Just Her Patisserie!"*
+
+---
+
+# ⭐ Cust_Guna
+
+### Priya Sharma
+
+⭐⭐⭐⭐⭐
+
+*"Amazing customer service and the pastries are always fresh. The Red Velvet Cake is my absolute favorite!"*
+
+---
+
+# ⭐ Cust_Machan
+
+### Michael Davis
+
+⭐⭐⭐⭐⭐
+
+*"Wonderful bakery with excellent quality desserts. Everything tastes homemade and fresh every single time."*
+
+---
+
+# 🎂 Decoration
+
+### Handcrafted Decorations
+
+Every cake is decorated by skilled bakers with precision, creativity, and attention to every detail.
+
+---
+
+# 🍩 Donut_Pastry
+
+### Gourmet Donut
+
+Soft, fluffy donut topped with rich cream and delicious sweet glaze.
+
+---
+
+# 🍓 Fruit_Cake
+
+### Fresh Fruit Cake
+
+Light vanilla sponge layered with whipped cream and topped with seasonal fresh fruits.
+
+---
+
+# 🥭 Mango_Cake
+
+### Mango Cake
+
+A tropical delight made with real mango puree, soft sponge, and smooth whipped cream.
+
+---
+
+# 🥛 Milk_Cake
+
+### Milk Cake
+
+A soft, creamy cake with a delicate milk flavor that melts in your mouth.
+
+---
+
+# 🍰 Mille_Feuille
+
+### Mille-Feuille
+
+Classic French pastry with crispy puff pastry layers and smooth vanilla cream filling.
+
+---
+
+# 🌈 Multi_Color_Cake
+
+### Rainbow Celebration Cake
+
+Colorful layers of moist sponge and creamy frosting designed to brighten every celebration.
+
+---
+
+# 📦 Packing
+
+### Premium Packaging
+
+Every order is carefully packed in elegant boxes to keep your desserts fresh, safe, and ready for gifting.
+
+---
+
+# 🍍 Pineapple
+
+### Pineapple Cake
+
+Soft vanilla sponge layered with juicy pineapple pieces and light whipped cream.
+
+---
+
+# 💙 Red_Velvet
+
+### Signature Red Velvet Cake
+
+A luxurious red velvet cake with smooth cream cheese frosting and elegant floral decorations.
+
+---
+
+# ❤️ Red_Velvet_Cake
+
+### Classic Red Velvet
+
+Rich cocoa-flavored sponge layered with silky cream cheese frosting for a timeless favorite.
+
+---
+
+# ❤️ Red_Velvet_Cake2
+
+### Premium Red Velvet Delight
+
+Our bestselling red velvet cake, crafted with premium ingredients and finished with smooth cream cheese frosting.
+
+---
+
+# 🍓 Strawberry_Tart
+
+### Strawberry Tart
+
+A buttery tart crust filled with creamy vanilla custard and topped with fresh, juicy strawberries.
+
+---
+
+# 🏆 Logo_Image
+
+### Just Her Patisserie
+
+**"Where Every Bite Feels Like Home."**
+
+A premium bakery dedicated to handcrafted cakes, artisan pastries, fresh breads, and delightful desserts made with love, passion, and the finest ingredients every day.

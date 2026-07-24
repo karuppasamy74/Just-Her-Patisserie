@@ -1,0 +1,763 @@
+/* Mobile Small - 320px */
+
+@media (min-width:320px) and (max-width:374px){
+
+/* Index Page Media Query */
+
+/* <!-- Top Navigation Section Media Query Code --> */
+
+    body{
+        width: 100%;
+        margin: 0;
+    }
+
+    .navbar{
+        width: 95%;
+        margin: 10px auto;
+        padding: 10px;
+        border-radius: 15px;
+    }
+
+    .container-fluid img{
+        width: 45px;
+        height: 45px;
+    }
+
+    .container-fluid span{
+        font-size: 16px !important;
+    }
+
+    .navbar-toggler{
+        padding: 4px 8px;
+    }
+
+    .navbar-nav{
+        margin-top: 15px;
+        text-align: center;
+    }
+
+    .navbar-nav .nav-item{
+        margin: 8px 0 !important;
+    }
+
+    .navbar .nav-link{
+        font-size: 15px;
+    }
+
+    .navbar .nav-link::after{
+        display: none;
+    }
+
+/* <!-- Top Navigation Section Media Query Code end --> */
+
+/* <!-- Footer Section Media Query Code --> */
+
+    .foot{
+        padding: 20px 10px;
+        margin-top: 30px;
+        text-align: center;
+    }
+
+    .foot h1{
+        font-size: 1.4rem;
+    }
+
+    .foot p{
+        font-size: 0.85rem;
+        line-height: 1.5;
+    }
+
+    .foot h6{
+        font-size: 0.75rem;
+    }
+
+/* <!-- Footer Section Media Query Code end --> */
+
+/* Index Page Media Query Ends */
+
+/* Cake Page Media Query */
+    
+    .ImageContainer{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .MainImage img{
+        width: 240px;
+        height: 240px;
+    }
+
+    /* <!-- special_Order Section Media Query --> */
+
+    .special_Order{
+        padding: 30px 15px;
+    }
+
+    .special_Order h1{
+        font-size: 28px;
+        line-height: 1.3;
+        text-align: center;
+    }
+
+    .special_Order p{
+        font-size: 15px;
+        text-align: center;
+    }
+
+    .special_Order li{
+        font-size: 15px;
+    }
+
+    .special_Order .badge{
+        display: block;
+        width: fit-content;
+        margin: 0 auto 20px;
+    }
+
+    .special_Order_cake{
+        margin-top: 30px;
+        width: 100%;
+        max-width: 250px;
+    }
+
+
+    /* <!-- special_Order Section Media Query --> */
+
+/* Cake Page Media Query end*/
+
+}
+/* -------------------------------------------------------------------------------- */
+
+/* Mobile Medium - 375px */
+
+@media (min-width:375px) and (max-width:424px){
+
+/* Index Page Media Query */
+
+/* <!-- Top Navigation Section Html Code --> */
+
+    body{
+        width: 100%;
+        margin: 0;
+    }
+
+    .navbar{
+        width: 95%;
+        margin: 10px auto;
+        padding: 12px;
+    }
+
+    .container-fluid img{
+        width: 50px;
+        height: 50px;
+    }
+
+    .container-fluid span{
+        font-size: 18px !important;
+    }
+
+    .navbar-nav{
+        margin-top: 15px;
+        text-align: center;
+    }
+
+    .navbar-nav .nav-item{
+        margin: 10px 0 !important;
+    }
+
+    .navbar .nav-link{
+        font-size: 16px;
+    }
+
+/* <!-- Top Navigation Section Html Code end --> */
+
+/* <!-- Footer Section Media Query Code --> */
+
+.foot{
+        padding: 25px 15px;
+        margin-top: 35px;
+        text-align: center;
+    }
+
+    .foot h1{
+        font-size: 1.6rem;
+    }
+
+    .foot p{
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+
+    .foot h6{
+        font-size: 0.8rem;
+    }
+
+/* <!-- Footer Section Media Query Code end --> */
+
+/* Index Page Media Query Ends */
+
+/* Cake Page Media Query */
+    
+    .ImageContainer{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .MainImage img{
+        width: 280px;
+        height: 280px;
+    }
+
+    /* <!-- special_Order Section Media Query --> */
+
+    .special_Order h1{
+        font-size: 32px;
+        text-align: center;
+    }
+
+    .special_Order p{
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .special_Order li{
+        font-size: 16px;
+    }
+
+    .special_Order .badge{
+        display: block;
+        width: fit-content;
+        margin: 0 auto 20px;
+    }
+
+    .special_Order_cake{
+        margin-top: 30px;
+        width: 100%;
+        max-width: 280px;
+    }
+
+
+    /* <!-- special_Order Section Media Query --> */
+/* Cake Page Media Query */
+
+}
+
+/* -------------------------------------------------------------------------------- */
+
+/* Mobile Large - 425px */
+
+/* <!-- Top Navigation Section Html Code --> */
+
+@media (min-width:425px) and (max-width:767px){
+
+/* Index Page Media Query */
+
+    body{
+        width: 100%;
+        margin: 0;
+    }
+
+    .navbar{
+        width: 95%;
+        margin: 15px auto;
+        padding: 15px;
+    }
+
+    .container-fluid img{
+        width: 55px;
+        height: 55px;
+    }
+
+    .container-fluid span{
+        font-size: 20px !important;
+    }
+
+    .navbar-nav{
+        margin-top: 15px;
+        text-align: center;
+    }
+
+    .navbar-nav .nav-item{
+        margin: 10px 0 !important;
+    }
+
+    .navbar .nav-link{
+        font-size: 17px;
+    }
+
+/* <!-- Top Navigation Section Html Code end --> */
+
+/* <!-- Footer Section Media Query Code --> */
+
+    .foot{
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    .foot h1{
+        font-size: 1.8rem;
+    }
+
+    .foot p{
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+
+    .foot h6{
+        font-size: 0.9rem;
+    }
+
+/* <!-- Footer Section Media Query Code end --> */
+
+/* Index Page Media Query Ends */
+
+/* Cake Page Media Query */
+    
+    .ImageContainer{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .MainImage img{
+        width: 320px;
+        height: 320px;
+    }
+
+    /* <!-- special_Order Section Media Query --> */
+
+      .special_Order h1{
+        font-size: 42px;
+    }
+
+    .special_Order p{
+        font-size: 17px;
+    }
+
+    .special_Order li{
+        font-size: 17px;
+    }
+
+    .special_Order_cake{
+        width: 100%;
+        max-width: 350px;
+    }
+
+    /* <!-- special_Order Section Media Query --> */
+/* Cake Page Media Query */
+
+}
+/* -------------------------------------------------------------------------------- */
+
+/* Tablet - 768px */
+
+/* <!-- Top Navigation Section Html Code --> */
+
+/* Index Page Media Query */
+
+@media (min-width:768px) and (max-width:1023px){
+
+    .navbar{
+        width: 95%;
+        margin: 10px 50px 20px 50px;
+        padding: 15px 25px;
+    }
+
+    .container-fluid img{
+        width: 55px;
+        height: 55px;
+    }
+
+    .container-fluid span{
+        font-size: 22px !important;
+    }
+
+    .navbar .nav-link{
+        font-size: 16px;
+    }
+
+/* <!-- Top Navigation Section Html Code end --> */
+
+/* <!-- Footer Section Media Query Code --> */
+
+    .foot h1{
+        font-size: 2rem;
+    }
+
+    .foot p{
+        font-size: 1.05rem;
+    }
+
+    .foot h6{
+        font-size: 0.95rem;
+    }
+
+/* <!-- Footer Section Media Query Code end --> */
+
+/* Index Page Media Query Ends */
+
+/* Cake Page Media Query */
+    
+    .ImageContainer{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .MainImage img{
+        width: 500px;
+        height: 500px;
+    }
+
+    /* <!-- special_Order Section Media Query --> */
+
+    
+    .special_Order h1{
+        font-size: 44px;
+    }
+
+    .special_Order p{
+        font-size: 18px;
+    }
+
+    .special_Order_cake{
+        max-width: 420px;
+    }
+
+    /* <!-- special_Order Section Media Query --> */
+/* Cake Page Media Query */
+
+}
+/* -------------------------------------------------------------------------------- */
+
+/* Laptop Small - 1024px */
+
+/* <!-- Top Navigation Section Html Code --> */
+
+@media (min-width:1024px) and (max-width:1439px){
+
+/* Index Page Media Query*/
+
+    .navbar{
+        width: 80%;
+        margin: 50px 50px 20px 50px;
+        padding: 15px 35px;
+    }
+
+    .container-fluid span{
+        font-size: 24px !important;
+    }
+
+/* <!-- Top Navigation Section Html Code end --> */
+
+/* <!-- Footer Section Media Query Code --> */
+
+    .foot h1{
+        font-size: 2.2rem;
+    }
+
+    .foot p{
+        font-size: 1.1rem;
+    }
+
+    .foot h6{
+        font-size: 1rem;
+    }
+
+/* <!-- Footer Section Media Query Code end --> */
+
+/* Index Page Media Query Ends */
+
+/* Cake Page Media Query */
+    
+    .ImageContainer{
+        flex-direction: row;
+        gap: 20px;
+    }
+
+    .MainImage img{
+        width: 500px;
+        height: 500px;
+    }
+
+    /* <!-- special_Order Section Media Query --> */
+
+    .special_Order h1{
+        font-size: 48px;
+    }
+
+    .special_Order_cake{
+        max-width: 500px;
+    }
+
+    /* <!-- special_Order Section Media Query --> */
+/* Cake Page Media Query */
+
+}
+/* -------------------------------------------------------------------------------- */
+
+/* Laptop Large - 1440px */
+
+/* <!-- Top Navigation Section Html Code --> */
+
+@media (min-width:1440px) and (max-width:2559px){
+
+/* Index Page Media Query*/
+
+    .navbar{
+        width:75%;
+        margin:20px auto;
+        padding: 18px 40px;
+    }
+
+/* <!-- Top Navigation Section Html Code end --> */
+
+/* <!-- Footer Section Media Query Code --> */
+
+    .foot h1{
+        font-size: 2.5rem;
+    }
+
+    .foot p{
+        font-size: 1.2rem;
+    }
+
+    .foot h6{
+        font-size: 1.1rem;
+    }
+
+/* <!-- Footer Section Media Query Code end --> */
+
+/* Index Page Media Query Ends */
+
+/* Cake Page Media Query */
+    
+    .ImageContainer{
+        flex-direction: row;
+        gap: 20px;
+    }
+
+    .MainImage img{
+        width: 650px;
+        height: 650px;
+    }
+
+/* Cake Page Media Query */
+
+}
+
+/* -------------------------------------------------------------------------------- */
+
+/* 4K - 2560px and Above */
+
+/* <!-- Top Navigation Section Html Code --> */
+
+@media (min-width:2560px){
+
+/* Index Page Media Query */
+
+    .navbar{
+        width:75%;
+        max-width:1800px;
+        margin:30px auto;
+    }
+
+    .container-fluid span{
+        font-size: 30px !important;
+    }
+
+    .navbar .nav-link{
+        font-size: 20px;
+    }
+
+    .container-fluid img{
+        width: 80px;
+        height: 80px;
+    }
+
+/* <!-- Top Navigation Section Html Code end --> */
+
+/* <!-- Footer Section Media Query Code --> */
+
+    .foot h1{
+        font-size: 2.5rem;
+    }
+
+    .foot p{
+        font-size: 1.2rem;
+    }
+
+    .foot h6{
+        font-size: 1.1rem;
+    }
+
+/* <!-- Footer Section Media Query Code end --> */
+
+/* Index Page Media Query Ends */
+
+/* Cake Page Media Query */
+    
+    .ImageContainer{
+        flex-direction: row;
+        gap: 20px;
+    }
+
+    .MainImage img{
+        width: 750px;
+        height: 750px;
+    }
+
+    /* <!-- special_Order Section Media Query --> */
+
+        .special_Order h1{
+        font-size: 56px;
+    }
+
+    .special_Order p,
+    .special_Order li{
+        font-size: 22px;
+    }
+
+    .special_Order_cake{
+        max-width: 650px;
+    }
+
+    /* <!-- special_Order Section Media Query --> */
+/* Cake Page Media Query */
+
+}
+
+/* -------------------------------------------------------------------------------- */
+/* -------------------------------------------------------------------------------- */
+
+
+
+/* Mobile Small (320px - 375px) */
+@media (min-width:320px) and (max-width:375px){
+
+    .Pastries-Menu{
+        width:95%;
+        padding:20px 10px;
+    }
+
+    .Pastries-Menu-h1{
+        padding:15px;
+        font-size:28px;
+        text-align:center;
+    }
+
+    .Pastries-Menu-p{
+        padding:15px;
+        font-size:15px;
+        text-align:center;
+        line-height:1.6;
+    }
+
+    .Pastries-Menu-a-div{
+        padding-left:0;
+        justify-content:center;
+        gap:10px;
+    }
+
+    .Pastries-Menu-a{
+        font-size:14px;
+        padding:8px 14px;
+    }
+
+}
+
+/* Mobile Large (376px - 425px) */
+@media (min-width:376px) and (max-width:425px){
+
+    .Pastries-Menu{
+        width:95%;
+        padding:20px 15px;
+    }
+
+    .Pastries-Menu-h1{
+        padding:20px;
+        font-size:32px;
+        text-align:center;
+    }
+
+    .Pastries-Menu-p{
+        padding:20px;
+        font-size:16px;
+        text-align:center;
+    }
+
+    .Pastries-Menu-a-div{
+        padding-left:0;
+        justify-content:center;
+        gap:12px;
+    }
+
+    .Pastries-Menu-a{
+        font-size:15px;
+        padding:9px 16px;
+    }
+
+}
+
+/* Tablet (426px - 768px) */
+@media (min-width:426px) and (max-width:768px){
+
+    .Pastries-Menu{
+        width:90%;
+    }
+
+    .Pastries-Menu-h1{
+        padding:30px;
+        font-size:38px;
+        text-align:center;
+    }
+
+    .Pastries-Menu-p{
+        padding:30px;
+        font-size:18px;
+        text-align:center;
+    }
+
+    .Pastries-Menu-a-div{
+        padding-left:0;
+        justify-content:center;
+    }
+
+    .Pastries-Menu-a{
+        font-size:17px;
+    }
+
+}
+
+/* Laptop (769px - 1024px) */
+@media (min-width:769px) and (max-width:1024px){
+
+    .Pastries-Menu{
+        width:90%;
+    }
+
+    .Pastries-Menu-h1{
+        font-size:42px;
+    }
+
+    .Pastries-Menu-p{
+        font-size:19px;
+    }
+
+}
+
+/* Desktop (1025px - 1440px) */
+@media (min-width:1025px) and (max-width:1440px){
+
+    .Pastries-Menu{
+        width:85%;
+    }
+
+}
+
+/* Large Desktop (1441px and above) */
+@media (min-width:1441px){
+
+    .Pastries-Menu{
+        width:80%;
+    }
+
+}

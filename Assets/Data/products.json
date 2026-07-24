@@ -1,0 +1,146 @@
+[
+    {
+        "id": 1,
+        "name": "Chocolate Truffle",
+        "category": "cakes",
+        "price": 650,
+        "image": "Chocolate_truffle.jpg",
+        "description": "Moist chocolate sponge layered with creamy chocolate ganache.",
+        "emoji": "\ud83c\udf82"
+    },
+    {
+        "id": 2,
+        "name": "Red Velvet Cake",
+        "category": "cakes",
+        "price": 750,
+        "image": "Red_Velvet.jpg",
+        "description": "Rich cocoa sponge layered with silky cream cheese frosting.",
+        "emoji": "\ud83c\udf82"
+    },
+    {
+        "id": 3,
+        "name": "Premium Chocolate Truffle",
+        "category": "cakes",
+        "price": 850,
+        "image": "Chocolate_Truffle_Chocolate.jpg",
+        "description": "Premium cocoa cake with silky chocolate frosting.",
+        "emoji": "\ud83c\udf6b"
+    },
+    {
+        "id": 4,
+        "name": "Classic Red Velvet",
+        "category": "cakes",
+        "price": 800,
+        "image": "Red_Velvet_Cake.jpg",
+        "description": "Soft red velvet sponge with smooth cream cheese frosting.",
+        "emoji": "\ud83c\udf82"
+    },
+    {
+        "id": 5,
+        "name": "Rainbow Celebration Cake",
+        "category": "cakes",
+        "price": 900,
+        "image": "Multi_Color_Cake.jpg",
+        "description": "Colorful layers of moist sponge with creamy frosting.",
+        "emoji": "\ud83c\udf08"
+    },
+    {
+        "id": 6,
+        "name": "Black Forest Cake",
+        "category": "cakes",
+        "price": 700,
+        "image": "Black_Forest.jpg",
+        "description": "Chocolate sponge with cream and cherry filling.",
+        "emoji": "\ud83c\udf52"
+    },
+    {
+        "id": 7,
+        "name": "Birthday Celebration Cake",
+        "category": "cakes",
+        "price": 950,
+        "image": "Birthday_Cake1.jpg",
+        "description": "A beautiful celebration cake for special moments.",
+        "emoji": "\ud83c\udf89"
+    },
+    {
+        "id": 8,
+        "name": "Pineapple Cake",
+        "category": "cakes",
+        "price": 650,
+        "image": "Pineapple.jpg",
+        "description": "Light sponge cake with fresh pineapple and cream.",
+        "emoji": "\ud83c\udf4d"
+    },
+    {
+        "id": 9,
+        "name": "Croissant",
+        "category": "pastries",
+        "price": 120,
+        "image": "Croissant.png",
+        "description": "Buttery croissants with crispy golden layers.",
+        "emoji": "\ud83e\udd50"
+    },
+    {
+        "id": 10,
+        "name": "Chocolate Eclair",
+        "category": "pastries",
+        "price": 150,
+        "image": "Chocolate_Eclair.png",
+        "description": "Soft choux pastry filled with cream and chocolate glaze.",
+        "emoji": "\ud83c\udf6b"
+    },
+    {
+        "id": 11,
+        "name": "Cream Puff",
+        "category": "pastries",
+        "price": 130,
+        "image": "Cream_Puff.png",
+        "description": "Light pastry filled with smooth creamy filling.",
+        "emoji": "\ud83e\uddc1"
+    },
+    {
+        "id": 12,
+        "name": "Donut Pastry",
+        "category": "pastries",
+        "price": 110,
+        "image": "Donut_Pastry.png",
+        "description": "Soft and delicious sweet pastry treat.",
+        "emoji": "\ud83c\udf69"
+    },
+    {
+        "id": 13,
+        "name": "Apple Turnover",
+        "category": "pastries",
+        "price": 140,
+        "image": "Apple_Turnover.png",
+        "description": "Flaky pastry filled with sweet apple filling.",
+        "emoji": "\ud83c\udf4e"
+    },
+    {
+        "id": 14,
+        "name": "Baklava",
+        "category": "pastries",
+        "price": 180,
+        "image": "Baklava.png",
+        "description": "Crispy layered pastry with a sweet nut filling.",
+        "emoji": "\ud83c\udf6f"
+    },
+    {
+        "id": 15,
+        "name": "Cheese Danish",
+        "category": "pastries",
+        "price": 160,
+        "image": "Cheese_Danish.png",
+        "description": "Flaky Danish pastry with a creamy cheese filling.",
+        "emoji": "\ud83e\udd50"
+    },
+    {
+        "id": 16,
+        "name": "Strawberry Tart",
+        "category": "pastries",
+        "price": 220,
+        "image": "Strawberry_Tart.png",
+        "description": "Fresh strawberries on a creamy pastry tart.",
+        "emoji": "\ud83c\udf53"
+    }
+]

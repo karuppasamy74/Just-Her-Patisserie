@@ -1,0 +1,165 @@
+/* Font Import For Navigation Section Shop Name */
+/*  font-family: "Montenegrin Gothic One", serif; */
+
+@import url('https://fonts.googleapis.com/css2?family=Montenegrin+Gothic+One&display=swap');
+
+/* Font Import For Whole Body */
+ /* font-family: "Poppins", sans-serif; */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+html{
+    scroll-behavior:smooth;
+}
+    /* 
+    Page Color Codes Used
+
+    primary: #D4A373; 
+    secondary: #FAEDCD;
+    background: #FEFAE0;
+    text: #6F4E37;
+    hover: #BC8A5F;
+    white: #FFFFFF; */
+.page-section{
+    width: 90%;
+    max-width: 1400px;
+    margin: 30px auto;
+    border-radius: 30px;
+}
+/* <!-- Top Navigation Section Css Code --> */
+
+.navbar{
+    display: flex;
+    width: 100%;
+    margin: 0;
+    padding: 15px 40px;
+    border-radius: 25px;
+    box-shadow: 0 5px 15px rgba(212, 163, 115, 0.4);
+}
+
+.container-fluid span{
+    font-family: "Montenegrin Gothic One", serif;
+    color: #f27910;
+}
+
+.navbar .nav-link{
+    color: #6F4E37;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-link::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    background-color: #D4A373;
+    transition: width 0.3s ease;
+}
+
+.navbar .nav-link:hover{
+    color: #D4A373;
+    box-shadow: 0 5px 15px rgba(212, 163, 115, 0.4);
+    border-radius: 10px;
+}
+
+.navbar .nav-link:hover::after{
+    width: 100%;
+}
+
+/* <!-- Top Navigation Section Css Code End--> */
+
+/* <!-- Main Image Section Css Code --> */
+
+.container img{
+    border-radius: 20px;
+}
+
+/* <!-- Main Image Section Html Code end --> */
+
+.Pastries-Menu{
+    padding:30px;
+    background-color:#faf0b5;
+}
+.Pastries-Menu-h1{
+    text-align: left;
+    padding: 50px;
+    padding-top: 10px;
+    padding-bottom:0;
+    font-family: "Montenegrin Gothic One", serif;
+    color:#6F4E37;
+    font-size: 45px;
+}
+.Pastries-Menu-p{
+    text-align: left;
+    padding: 50px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    font-family: "Poppins", sans-serif;
+    color:#BC8A5F;
+    font-size: 20px;
+}
+.Pastries-Menu-a-div{
+    display: flex;
+    gap: 20px;
+    padding-left: 50px;
+    flex-wrap: wrap;
+}
+.Pastries-Menu-a{
+    text-decoration: none;
+    font-size: 20px;
+    padding: 10px;
+    font-family: "Poppins", sans-serif;
+    color: white;
+    background-color:#BC8A5F ;
+    border-radius: 35px;
+}
+.Pastries-Menu-a:hover{
+    color: #BC8A5F;
+    background-color: white;
+    cursor: pointer;
+}
+/* <!-- special_Order Section Css Code --> */
+
+.special_Order{
+    background:#FAEDCD;
+    box-shadow:0 5px 15px rgba(0,0,0,.4);
+}
+.special_Order h1{
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.special_Order p{
+    font-size: 18px;
+    color: #666;
+    line-height: 1.8;
+}
+
+.special_Order li{
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.special_Order .badge{
+    border-radius: 30px;
+    font-size: 14px;
+}
+.special_Order img{
+    border-radius: 20px;
+}
+
+/* <!-- special_Order Section Css Code end --> */
+
+/* Footer Section Css Code*/
+.foot{
+    text-align: center;
+    margin-top: 50px;
+    padding: 30px;
+}
+
+/* Footer Section Css Code ends*/
